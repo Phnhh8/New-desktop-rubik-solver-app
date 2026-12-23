@@ -892,7 +892,7 @@ export default function App() {
             Rubik Solver 3D
           </a>
 
-          <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+          <nav className="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600">
             <a
               href="#workspace-stage"
               className="hover:text-slate-900 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
@@ -924,16 +924,35 @@ export default function App() {
               <Smartphone className="w-4 h-4" />
               Android App
             </a>
+            <a
+              href="https://drive.google.com/file/d/1inwiBonbt77vOl7nvMKuR1O6N1KqobU_/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-slate-900 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0 inline-flex items-center gap-1.5"
+            >
+              <Smartphone className="w-4 h-4" />
+              iOS IPA App
+            </a>
           </nav>
 
           <div className="flex items-center gap-2 shrink-0">
             <a
               href="#android-app"
-              className="md:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
+              className="lg:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
               aria-label="Android App"
             >
               <Smartphone className="w-4 h-4" />
               <span className="hidden sm:inline">Android App</span>
+            </a>
+            <a
+              href="https://drive.google.com/file/d/1inwiBonbt77vOl7nvMKuR1O6N1KqobU_/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="lg:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
+              aria-label="iOS IPA App"
+            >
+              <Smartphone className="w-4 h-4" />
+              <span className="hidden sm:inline">iOS IPA</span>
             </a>
             <button
               type="button"
@@ -1425,7 +1444,7 @@ export default function App() {
       <footer className="border-t border-slate-200 bg-white mt-16">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <span>Rubik Solver 3D — Supports 2x2 to 7x7 Cubes, Ghost Cube, Helicopter Cube, Pyraminx &amp; Megaminx</span>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-4">
             <a
               href="https://drive.usercontent.google.com/download?id=12kJ0UhaZqEk1r4mX-WQ_LzGkfb8kCd1i&export=download&authuser=0"
               target="_blank"
@@ -1433,6 +1452,14 @@ export default function App() {
               className="font-semibold text-blue-600 hover:text-blue-700 hover:underline underline-offset-2 whitespace-nowrap"
             >
               Download Android App
+            </a>
+            <a
+              href="https://drive.google.com/file/d/1inwiBonbt77vOl7nvMKuR1O6N1KqobU_/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-slate-800 hover:text-slate-950 hover:underline underline-offset-2 whitespace-nowrap"
+            >
+              Download iOS IPA App
             </a>
             <span>Powered locally in your browser with Web Workers &amp; WebGL</span>
           </div>
