@@ -3,12 +3,13 @@
   "private": true,
   "version": "1.0.0",
   "description": "Interactive 3D Rubik's Cube and twisty puzzle solver.",
+  "author": "Rubik 3x3 Solver",
   "main": "electron/main.cjs",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
-    "build:exe": "npm run build && npx electron-builder --win --config electron-builder.json",
+    "build:exe": "npm run build && npx electron-builder --win --config electron-builder.json --publish never",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js release",
     "lint": "tsc --noEmit"

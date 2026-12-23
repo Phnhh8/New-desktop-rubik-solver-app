@@ -27,11 +27,13 @@ jobs:
         run: npm install --no-save electron electron-builder
 
       - name: Package Windows EXE
-        run: npx electron-builder --win --config electron-builder.json
+        run: npx electron-builder --win --config electron-builder.json --publish never
 
       - name: Upload EXE artifacts
         uses: actions/upload-artifact@v4
         with:
           name: Rubik-3x3-Solver-Windows-EXE
-          path: release/*.exe
+          path: |
+            release/*.exe
+            !release/*.__uninstaller.exe
           if-no-files-found: error

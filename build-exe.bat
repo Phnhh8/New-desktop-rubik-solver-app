@@ -22,7 +22,7 @@ call npm install --no-save electron electron-builder
 if errorlevel 1 goto :error
 
 echo [4/4] Packaging Windows EXE (installer + portable)...
-call npx electron-builder --win --config electron-builder.json
+call npx electron-builder --win --config electron-builder.json --publish never
 if errorlevel 1 goto :error
 
 echo.
