@@ -17,23 +17,31 @@ jobs:
         with:
           node-version: 22
 
+      - name: Setup Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust build
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
       - name: Install dependencies
         run: npm install
 
-      - name: Build web app
-        run: npm run build
+      - name: Build lightweight Windows EXE with Tauri
+        run: npx --yes @tauri-apps/cli@2 build --bundles nsis
 
-      - name: Install Electron and electron-builder
-        run: npm install --no-save electron electron-builder
-
-      - name: Package Windows EXE
-        run: npx electron-builder --win --config electron-builder.json --publish never
+      - name: Collect EXE files
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path release | Out-Null
+          Copy-Item "src-tauri\target\release\bundle\nsis\*.exe" -Destination "release\" -Force
+          Copy-Item "src-tauri\target\release\rubik-3x3-solver.exe" -Destination "release\Rubik 3x3 Solver-portable.exe" -Force
+          Get-ChildItem release\*.exe | Select-Object Name, @{Name="SizeMB";Expression={[math]::Round($_.Length / 1MB, 2)}}
 
       - name: Upload EXE artifacts
         uses: actions/upload-artifact@v4
         with:
           name: Rubik-3x3-Solver-Windows-EXE
-          path: |
-            release/*.exe
-            !release/*.__uninstaller.exe
+          path: release/*.exe
           if-no-files-found: error

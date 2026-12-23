@@ -1,0 +1,19 @@
+[package]
+name = "rubik-3x3-solver"
+version = "1.0.0"
+description = "Interactive 3D Rubik's Cube and twisty puzzle solver"
+authors = ["Rubik 3x3 Solver"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true
