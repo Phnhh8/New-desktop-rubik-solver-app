@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "Interactive 3D Rubik's Cube and twisty puzzle solver.",
-  "author": "Rubik 3x3 Solver",
+  "author": "Phnhh_8 Dev",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",

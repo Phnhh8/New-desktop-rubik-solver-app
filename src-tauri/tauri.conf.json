@@ -27,6 +27,9 @@
   "bundle": {
     "active": true,
     "targets": ["nsis"],
+    "publisher": "Phnhh_8 Dev",
+    "copyright": "Copyright © 2026 Phnhh_8 Dev",
+    "shortDescription": "Interactive 3D Rubik's Cube and twisty puzzle solver",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",

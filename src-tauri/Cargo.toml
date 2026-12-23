@@ -2,7 +2,7 @@
 name = "rubik-3x3-solver"
 version = "1.0.0"
 description = "Interactive 3D Rubik's Cube and twisty puzzle solver"
-authors = ["Rubik 3x3 Solver"]
+authors = ["Phnhh_8 Dev"]
 edition = "2021"
 
 [build-dependencies]
